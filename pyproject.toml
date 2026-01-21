@@ -1,0 +1,10 @@
+[project]
+name = "emotion"
+version = "0.1.0"
+description = "抖音表情包收集器 - 在抖音网页端一键收集表情包，点击即可复制到剪贴板"
+requires-python = ">=3.13"
+dependencies = [
+    "flask>=3.0.0",
+    "pillow>=10.0.0",
+    "pywin32>=306",
+]
